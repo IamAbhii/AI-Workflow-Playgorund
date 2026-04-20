@@ -1,0 +1,122 @@
+[
+  {
+    "id": "p-101",
+    "name": "Aurora Noise-Cancel Headphones",
+    "category": "audio",
+    "price": 349000,
+    "rating": 4.8,
+    "stock": 18,
+    "description": "Wireless over-ear headphones with adaptive ANC and 40-hour battery life.",
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "p-102",
+    "name": "Pulse Fitness Smartwatch",
+    "category": "wearables",
+    "price": 279000,
+    "rating": 4.4,
+    "stock": 25,
+    "description": "Track workouts, sleep, and heart rate with water resistance up to 50m.",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "p-103",
+    "name": "Nebula Mechanical Keyboard",
+    "category": "productivity",
+    "price": 229000,
+    "rating": 4.7,
+    "stock": 31,
+    "description": "Low-profile mechanical keyboard with tri-mode connectivity and hot-swap switches.",
+    "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "p-104",
+    "name": "Atlas Ergonomic Mouse",
+    "category": "productivity",
+    "price": 189000,
+    "rating": 4.5,
+    "stock": 42,
+    "description": "Vertical ergonomic mouse with programmable buttons and silent clicks.",
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "p-105",
+    "name": "Drift Wireless Earbuds",
+    "category": "audio",
+    "price": 219000,
+    "rating": 4.3,
+    "stock": 40,
+    "description": "Compact true wireless earbuds with spatial sound and fast charging case.",
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "p-106",
+    "name": "Vertex 4K Webcam",
+    "category": "accessories",
+    "price": 249000,
+    "rating": 4.2,
+    "stock": 20,
+    "description": "Ultra-clear webcam with low-light correction and dual microphones.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "p-107",
+    "name": "Rift Pro Controller",
+    "category": "gaming",
+    "price": 199000,
+    "rating": 4.6,
+    "stock": 29,
+    "description": "Pro-grade game controller with customizable paddles and haptic triggers.",
+    "image": "https://images.unsplash.com/photo-1486401899868-0e435ed85128?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "p-108",
+    "name": "Halo RGB Light Bar",
+    "category": "gaming",
+    "price": 159000,
+    "rating": 4.1,
+    "stock": 54,
+    "description": "Desk-mounted light bars with synced reactive lighting modes.",
+    "image": "https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "p-109",
+    "name": "Nimbus Portable SSD 2TB",
+    "category": "accessories",
+    "price": 289000,
+    "rating": 4.9,
+    "stock": 16,
+    "description": "High-speed portable SSD with USB-C and hardware encryption.",
+    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "p-110",
+    "name": "Orbit Phone Gimbal",
+    "category": "accessories",
+    "price": 239000,
+    "rating": 4.2,
+    "stock": 22,
+    "description": "Three-axis gimbal with AI subject tracking for smooth mobile videos.",
+    "image": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "p-111",
+    "name": "Flow Standing Desk Converter",
+    "category": "productivity",
+    "price": 319000,
+    "rating": 4.4,
+    "stock": 14,
+    "description": "Adjustable desk converter with keyboard tray and cable management.",
+    "image": "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "p-112",
+    "name": "Aero Smart Ring",
+    "category": "wearables",
+    "price": 259000,
+    "rating": 4.0,
+    "stock": 33,
+    "description": "Lightweight smart ring for sleep tracking, readiness score, and gestures.",
+    "image": "https://images.unsplash.com/photo-1612118536390-4d44f68d15d0?auto=format&fit=crop&w=1200&q=80"
+  }
+]
