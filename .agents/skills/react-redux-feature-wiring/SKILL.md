@@ -72,6 +72,7 @@ const handleAddToCart = () => {
 - Passing display values (formatted prices) into actions instead of canonical values
 - Updating local state and Redux state for the same data source
 - Forgetting to clear coupon state when cart semantics require it
+- Importing `redux-persist` storage from CommonJS path (`redux-persist/lib/storage`) in a Vite project — use the ESM path (`redux-persist/es/storage`) instead, or `storage.getItem is not a function` errors will occur at runtime
 
 ## Definition of Done
 
